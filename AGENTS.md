@@ -234,6 +234,11 @@ Ask before you:
 - do anything that touches live data
 - push to `main`, because that deploys to production
 
+Plan before you change the schema, auth/RLS, or invoice numbering. Propose a plan
+that covers the migration, what happens to existing rows, and how you'll check it,
+then wait for approval before writing code. These are the hardest changes to undo
+once they reach live data.
+
 ## Never
 
 - Commit `.env`, `credentials.json`, or `token.json`.
